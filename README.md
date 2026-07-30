@@ -37,6 +37,7 @@ hiretech-ai-career-platform/
 ├── app.js
 ├── README.md
 └── .gitignore
+```
 
 ## How to Run Locally
 
