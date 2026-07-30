@@ -33,12 +33,10 @@ HireTech AI is a career-tech frontend prototype designed for students and early-
 ```text
 hiretech-ai-career-platform/
 ├── index.html
-├── css/
-│   └── styles.css
-├── js/
-│   └── app.js
-└── README.md
-```
+├── styles.css
+├── app.js
+├── README.md
+└── .gitignore
 
 ## How to Run Locally
 
