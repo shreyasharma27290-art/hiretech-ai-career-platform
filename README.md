@@ -1,79 +1,58 @@
-# HireTech AI — Career Platform Prototype
+🎨 HireTech AI — Career Platform UI Prototype
+A frontend prototype exploring the product experience for an AI career platform: what an ATS analyzer, roadmap generator, and mock-interview coach feel like for students and early-career candidates.
 
-HireTech AI is a career-tech frontend prototype designed for students and early-career candidates. It includes UI modules for resume analysis, ATS scoring, job matching, AI career roadmap generation, mock interview preparation, HR dashboards, and admin/security screens.
+🔗 Live demo: frontend-eight-mu-xewlhz20tr.vercel.app
 
-> **Current status:** Frontend prototype / demo project. Some scores, jobs, candidates, and AI responses are sample data used for demonstration. Backend AI/NLP integration is planned as a future improvement.
+🧭 How this fits with CVMatch
+HireTech is the design / UI layer; CVMatch is the full-stack engine behind it.
 
-## Live Demo
+HireTech (this repo)	CVMatch
+Scope	UI/UX prototype	Full-stack product
+Frontend	HTML / CSS / vanilla JS	HTML / CSS / JS
+Backend	❌ (sample data)	✅ FastAPI + SQLAlchemy
+AI / NLP	❌ (mocked)	✅ spaCy + Claude + Pinecone
+Status	Design exploration	In active development
+Think of HireTech as the clickable mockup, and CVMatch as the real thing it's informing.
 
-[View Live Project](https://frontend-eight-mu-xewlhz20tr.vercel.app/)
+✨ Features (UI modules)
+Candidate Career Hub
+ATS Resume Analyzer (prototype UI)
+Job matching & optimizer UI
+AI Career Roadmap Generator
+Communication-skills practice module
+Mock interview & career-coach UI
+HR candidate-ranking dashboard
+Admin governance & security screens
+Multi-theme UI modes
+Responsive single-page interface
+⚠️ Status: Frontend prototype. Scores, jobs, candidates, and AI responses shown are sample data for demonstration. Real backend/NLP integration lives in CVMatch.
 
-## Features
+🛠 Tech Stack
+HTML5 · CSS3 · Vanilla JavaScript
+Vercel deployment
+🏃 Run locally
+Bash
 
-- Candidate Career Hub UI
-- ATS Resume Analyzer prototype
-- Job matching and optimizer UI
-- AI Career Roadmap Generator
-- Communication skills practice module
-- Mock interview and career coach UI
-- HR candidate ranking dashboard
-- Admin governance and security screens
-- Multi-theme UI modes
-- Responsive single-page interface
+# Option 1: open directly
+open index.html
 
-## Tech Stack
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Vercel deployment
-
-## Project Structure
-
-```text
-hiretech-ai-career-platform/
-├── index.html
-├── styles.css
-├── app.js
-├── README.md
-└── .gitignore
-```
-
-## How to Run Locally
-
-Option 1: Open directly
-
-```text
-Open index.html in your browser
-```
-
-Option 2: Run with a local server
-
-```bash
+# Option 2: local server
 npx serve .
-```
+📚 What I learned
+Building a large multi-section web app UI
+Designing dashboards for candidates, HR, and admins
+Interactive JavaScript components
+Structuring a frontend project (separate HTML/CSS/JS)
+Presenting an AI product idea as a working prototype
+🔮 Future improvements
+Port this UI onto the CVMatch FastAPI backend
+Connect real PDF/DOCX parsing + NLP ATS scoring
+Persist users & scan history in a database
+Add a real AI chatbot via backend API
+Add authentication & role-based access
+👤 Author
+Shriya Sharma — B.Tech IT student, aspiring Full Stack AI/GenAI developer
 
-## What I Learned
-
-- Building a large multi-section web application UI
-- Designing dashboards for candidates, HR users, and admins
-- Creating interactive JavaScript components
-- Structuring a frontend project with separate HTML, CSS, and JS files
-- Presenting an AI product idea as a working prototype
-
-## Future Improvements
-
-- Add FastAPI/Node.js backend
-- Connect real PDF/DOCX resume parsing
-- Add NLP-based ATS scoring
-- Store users and scan history in a database
-- Add real AI chatbot through backend API
-- Deploy backend on Render/Railway
-- Add authentication and role-based access
-
-## Author
-
-Shriya Sharma  
-GitHub: https://github.com/shreyasharma27290-art  
-Portfolio: https://portfolio-theta-orpin-11.vercel.app/  
-LinkedIn: https://www.linkedin.com/in/shriya-sharma-4a6b76374
+GitHub: @shreyasharma27290-art
+Portfolio: portfolio-liard-one-85.vercel.app
+LinkedIn: shriya-sharma-4a6b76374
